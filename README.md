@@ -81,7 +81,6 @@ npm run dev
 ```
 * Open your browser and navigate to `http://localhost:5173`.
 
----
 
 ## 🧪 Running Unit Tests
 
@@ -95,7 +94,6 @@ dotnet test
 **Output:**
 ![Unit Test Output](<images/Unit Tests/Unit Test Result.jpg>)
 
----
 
 ## 🔍 SonarQube Code Quality
 
@@ -105,8 +103,6 @@ The project actively enforces SonarQube static code analysis rules:
 ```powershell
 ./sonar-scanner-example.ps1
 ```
-
----
 
 ## 🖥 UI Screenshots
 ### Shared Pages
