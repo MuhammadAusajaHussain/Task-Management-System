@@ -58,7 +58,7 @@ Task Management System/
 
 ### 1. Database Configuration
 1. Ensure SQL Server (or SQL Server LocalDB) is installed.
-2. Open SQL Server Management Studio (SSMS) or Azure Data Studio and run the SQL script located in `database/SQLQuery1.sql` to initialize the `myDB` schema and default roles/categories.
+2. Open SQL Server Management Studio (SSMS) or Azure Data Studio and run the SQL script located in `database/Database Schema.sql` to initialize the `myDB` schema and default roles/categories.
 3. Verify the connection string in `backend/TaskManagement.API/TaskManagement.API/appsettings.json`:
 ```json
 "ConnectionStrings": {
