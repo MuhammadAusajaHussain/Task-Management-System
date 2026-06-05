@@ -1,4 +1,4 @@
-# Task Management System (10Pearls Internship Project)
+# Task Management System
 A modern, robust enterprise-grade Task Management System built with **ASP.NET Core 8 Web API** and **React 19**. Designed following clean architecture principles, adhering to rigorous software engineering standards including **xUnit testing**, **SonarQube static analysis**, and structured logging via **Serilog**.
 
 
